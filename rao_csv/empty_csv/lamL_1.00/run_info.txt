@@ -1,0 +1,31 @@
+sim:        rao_empty_lamL1.00@15000
+sim folder: C:\PC Documents
+exported:   Sat Dec 05 00:17:55 EST 2026
+physical time reached: 26.355436196542204 s
+time steps:            n/a
+
+parameters (SI):
+  LambdaOverL  1.00000
+  Lambda       4.82000
+  L_hull       4.82000
+  s_steepness  0.0356300
+  WaveH        0.171737
+  Amp          0.0858683
+  Tw           1.75703
+  omega        3.57603
+  k            1.30357
+  NT           200.000
+  dt           0.00878515
+  NPer         15.0000
+  t_stop       26.3554
+  Nlambda      80.0000
+  NH           20.0000
+  dxW          0.0602500
+  dzW          0.00858683
+  ZoneLen      7.23000
+
+files:
+  ZetaWP1 Monitor    3000 rows, last: 26.355436196542204,-0.057000000000000051
+  ZetaWP2 Monitor    3000 rows, last: 26.355436196542204,-0.041499999999999981
+  ZetaWP3 Monitor    3000 rows, last: 26.355436196542204,0.028999999999999915
+  ZetaWP4 Monitor    3000 rows, last: 26.355436196542204,-0.0024999999999999467

@@ -1,0 +1,68 @@
+2026-12-04 19:38:53  ===== SweepRun start, values [0.7, 1.25, 1.5, 1.75, 2.25, 2.5] =====
+2026-12-04 19:38:53  ---- lambda/L = 0.70 ----
+2026-12-04 19:38:53  saved as C:\Users\ianhermanson\Projects\StarCCM_RAO\final_RAO\rao_sweep_lamL0.70.sim
+2026-12-04 19:38:53  LambdaOverL = 0.70  (Lambda 3.374 m, Tw 1.470 s, dt 0.007350 s, t_stop 44.10 s)
+2026-12-04 19:38:53  solution cleared
+2026-12-04 19:38:53  volume mesh generated
+2026-12-04 19:38:54  initialized
+2026-12-04 19:38:54  run started
+2026-12-04 23:37:09  run finished: physical time 44.10107989502997 s, n/a steps, wall 3.971 h, n/a s/step
+2026-12-04 23:37:10  exported to C:\Users\ianhermanson\Projects\StarCCM_RAO\final_RAO\sweep_csv\lamL_0.70
+2026-12-04 23:37:10  saved C:\Users\ianhermanson\Projects\StarCCM_RAO\final_RAO\rao_sweep_lamL0.70.sim
+2026-12-04 23:37:10  lambda/L = 0.70 total wall time 3.972 h
+2026-12-04 23:37:10  ---- lambda/L = 1.25 ----
+2026-12-04 23:37:11  saved as C:\Users\ianhermanson\Projects\StarCCM_RAO\final_RAO\rao_sweep_lamL1.25.sim
+2026-12-04 23:37:11  LambdaOverL = 1.25  (Lambda 6.025 m, Tw 1.964 s, dt 0.009822 s, t_stop 58.93 s)
+2026-12-04 23:37:11  solution cleared
+2026-12-04 23:37:53  volume mesh generated
+2026-12-04 23:37:54  initialized
+2026-12-04 23:37:54  run started
+2026-12-05 01:35:37  run finished: physical time 58.93254691213682 s, n/a steps, wall 1.962 h, n/a s/step
+2026-12-05 01:35:37  exported to C:\Users\ianhermanson\Projects\StarCCM_RAO\final_RAO\sweep_csv\lamL_1.25
+2026-12-05 01:35:37  saved C:\Users\ianhermanson\Projects\StarCCM_RAO\final_RAO\rao_sweep_lamL1.25.sim
+2026-12-05 01:35:37  lambda/L = 1.25 total wall time 1.974 h
+2026-12-05 01:35:37  ---- lambda/L = 1.50 ----
+2026-12-05 01:35:38  saved as C:\Users\ianhermanson\Projects\StarCCM_RAO\final_RAO\rao_sweep_lamL1.50.sim
+2026-12-05 01:35:38  LambdaOverL = 1.50  (Lambda 7.230 m, Tw 2.152 s, dt 0.01076 s, t_stop 64.56 s)
+2026-12-05 01:35:38  solution cleared
+2026-12-05 01:36:19  volume mesh generated
+2026-12-05 01:36:20  initialized
+2026-12-05 01:36:20  run started
+2026-12-05 03:32:24  run finished: physical time 64.55737063001659 s, n/a steps, wall 1.935 h, n/a s/step
+2026-12-05 03:32:25  exported to C:\Users\ianhermanson\Projects\StarCCM_RAO\final_RAO\sweep_csv\lamL_1.50
+2026-12-05 03:32:25  saved C:\Users\ianhermanson\Projects\StarCCM_RAO\final_RAO\rao_sweep_lamL1.50.sim
+2026-12-05 03:32:25  lambda/L = 1.50 total wall time 1.947 h
+2026-12-05 03:32:25  ---- lambda/L = 1.75 ----
+2026-12-05 03:32:25  saved as C:\Users\ianhermanson\Projects\StarCCM_RAO\final_RAO\rao_sweep_lamL1.75.sim
+2026-12-05 03:32:25  LambdaOverL = 1.75  (Lambda 8.435 m, Tw 2.324 s, dt 0.01162 s, t_stop 69.73 s)
+2026-12-05 03:32:25  solution cleared
+2026-12-05 03:32:46  volume mesh generated
+2026-12-05 03:32:46  initialized
+2026-12-05 03:32:46  run started
+2026-12-05 05:05:03  run finished: physical time 69.7299298706854 s, n/a steps, wall 1.538 h, n/a s/step
+2026-12-05 05:05:03  exported to C:\Users\ianhermanson\Projects\StarCCM_RAO\final_RAO\sweep_csv\lamL_1.75
+2026-12-05 05:05:04  saved C:\Users\ianhermanson\Projects\StarCCM_RAO\final_RAO\rao_sweep_lamL1.75.sim
+2026-12-05 05:05:04  lambda/L = 1.75 total wall time 1.544 h
+2026-12-05 05:05:04  ---- lambda/L = 2.25 ----
+2026-12-05 05:05:04  saved as C:\Users\ianhermanson\Projects\StarCCM_RAO\final_RAO\rao_sweep_lamL2.25.sim
+2026-12-05 05:05:04  LambdaOverL = 2.25  (Lambda 10.85 m, Tw 2.636 s, dt 0.01318 s, t_stop 79.07 s)
+2026-12-05 05:05:04  solution cleared
+2026-12-05 05:05:17  volume mesh generated
+2026-12-05 05:05:18  initialized
+2026-12-05 05:05:18  run started
+2026-12-05 06:29:49  run finished: physical time 79.06630858963209 s, n/a steps, wall 1.409 h, n/a s/step
+2026-12-05 06:29:49  exported to C:\Users\ianhermanson\Projects\StarCCM_RAO\final_RAO\sweep_csv\lamL_2.25
+2026-12-05 06:29:50  saved C:\Users\ianhermanson\Projects\StarCCM_RAO\final_RAO\rao_sweep_lamL2.25.sim
+2026-12-05 06:29:50  lambda/L = 2.25 total wall time 1.413 h
+2026-12-05 06:29:50  ---- lambda/L = 2.50 ----
+2026-12-05 06:29:50  saved as C:\Users\ianhermanson\Projects\StarCCM_RAO\final_RAO\rao_sweep_lamL2.50.sim
+2026-12-05 06:29:50  LambdaOverL = 2.50  (Lambda 12.05 m, Tw 2.778 s, dt 0.01389 s, t_stop 83.34 s)
+2026-12-05 06:29:50  solution cleared
+2026-12-05 06:30:03  volume mesh generated
+2026-12-05 06:30:04  initialized
+2026-12-05 06:30:04  run started
+2026-12-05 07:55:56  run finished: physical time 81.85691991489564 s, n/a steps, wall 1.431 h, n/a s/step
+2026-12-05 07:55:56  exported to C:\Users\ianhermanson\Projects\StarCCM_RAO\final_RAO\sweep_csv\lamL_2.50
+2026-12-05 07:55:57  saved C:\Users\ianhermanson\Projects\StarCCM_RAO\final_RAO\rao_sweep_lamL2.50.sim
+2026-12-05 07:55:57  lambda/L = 2.50 total wall time 1.435 h
+2026-12-05 07:55:57  ===== SweepRun finished =====

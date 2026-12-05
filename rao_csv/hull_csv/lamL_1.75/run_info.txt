@@ -1,0 +1,33 @@
+sim:        rao_sweep_lamL1.75@30000
+sim folder: C:\Users\ianhermanson\Projects\StarCCM_RAO\final_RAO
+exported:   Sat Dec 05 05:05:03 EST 2026
+physical time reached: 69.7299298706854 s
+time steps:            n/a
+
+parameters (SI):
+  LambdaOverL  1.75000
+  Lambda       8.43500
+  L_hull       4.82000
+  s_steepness  0.0356300
+  WaveH        0.300539
+  Amp          0.150270
+  Tw           2.32433
+  omega        2.70322
+  k            0.744895
+  NT           200.000
+  dt           0.0116217
+  NPer         30.0000
+  t_stop       69.7299
+  Nlambda      80.0000
+  NH           20.0000
+  dxW          0.105438
+  dzW          0.0150270
+  ZoneLen      12.6525
+
+files:
+  Heave Monitor      6000 rows, last: 69.729929870685396,0.022245395886746122
+  Pitch Monitor      6000 rows, last: 69.729929870685396,0.088398936269409201
+  ZetaWP1 Monitor    6000 rows, last: 69.729929870685396,-0.12749999999999995
+  ZetaWP2 Monitor    6000 rows, last: 69.729929870685396,-0.033499999999999974
+  ZetaWP3 Monitor    6000 rows, last: 69.729929870685396,-0.033499999999999974
+  ZetaWP4 Monitor    6000 rows, last: 69.729929870685396,0.012999999999999901

@@ -1,0 +1,82 @@
+2026-12-04 22:35:02  ===== SweepEmptyTank start, values [0.7, 1.0, 1.25, 1.5, 1.75, 2.25, 2.5] =====
+2026-12-04 22:35:02  parameter s_steepness = 0.03563  (SI value 0.03563)
+2026-12-04 22:35:02  parameter NT = 200.0  (SI value 200.0)
+2026-12-04 22:35:02  parameter NPer = 15.0  (SI value 15.00)
+2026-12-04 22:35:02  ---- lambda/L = 0.70 ----
+2026-12-04 22:35:03  saved as C:\PC Documents\rao_empty_lamL0.70.sim
+2026-12-04 22:35:03  LambdaOverL = 0.70  (Lambda 3.374 m, Tw 1.470 s, dt 0.007350 s, t_stop 22.05 s)
+2026-12-04 22:35:03  solution cleared
+2026-12-04 22:37:38  volume mesh generated
+2026-12-04 22:37:39  initialized
+2026-12-04 22:37:39  run started
+2026-12-04 23:57:55  run finished: physical time 22.050539947517883 s, n/a steps, wall 1.338 h, n/a s/step
+2026-12-04 23:57:56  exported to C:\PC Documents\empty_csv\lamL_0.70
+2026-12-04 23:57:56  saved C:\PC Documents\rao_empty_lamL0.70.sim
+2026-12-04 23:57:56  lambda/L = 0.70 total wall time 1.382 h
+2026-12-04 23:57:56  ---- lambda/L = 1.00 ----
+2026-12-04 23:57:57  saved as C:\PC Documents\rao_empty_lamL1.00.sim
+2026-12-04 23:57:57  LambdaOverL = 1.00  (Lambda 4.820 m, Tw 1.757 s, dt 0.008785 s, t_stop 26.36 s)
+2026-12-04 23:57:57  solution cleared
+2026-12-04 23:58:38  volume mesh generated
+2026-12-04 23:58:38  initialized
+2026-12-04 23:58:38  run started
+2026-12-05 00:17:55  run finished: physical time 26.355436196542204 s, n/a steps, wall 0.3214 h, n/a s/step
+2026-12-05 00:17:55  exported to C:\PC Documents\empty_csv\lamL_1.00
+2026-12-05 00:17:55  saved C:\PC Documents\rao_empty_lamL1.00.sim
+2026-12-05 00:17:55  lambda/L = 1.00 total wall time 0.3330 h
+2026-12-05 00:17:55  ---- lambda/L = 1.25 ----
+2026-12-05 00:17:55  saved as C:\PC Documents\rao_empty_lamL1.25.sim
+2026-12-05 00:17:55  LambdaOverL = 1.25  (Lambda 6.025 m, Tw 1.964 s, dt 0.009822 s, t_stop 29.47 s)
+2026-12-05 00:17:55  solution cleared
+2026-12-05 00:18:35  volume mesh generated
+2026-12-05 00:18:35  initialized
+2026-12-05 00:18:35  run started
+2026-12-05 00:37:37  run finished: physical time 29.466273456064624 s, n/a steps, wall 0.3171 h, n/a s/step
+2026-12-05 00:37:37  exported to C:\PC Documents\empty_csv\lamL_1.25
+2026-12-05 00:37:37  saved C:\PC Documents\rao_empty_lamL1.25.sim
+2026-12-05 00:37:37  lambda/L = 1.25 total wall time 0.3283 h
+2026-12-05 00:37:37  ---- lambda/L = 1.50 ----
+2026-12-05 00:37:37  saved as C:\PC Documents\rao_empty_lamL1.50.sim
+2026-12-05 00:37:37  LambdaOverL = 1.50  (Lambda 7.230 m, Tw 2.152 s, dt 0.01076 s, t_stop 32.28 s)
+2026-12-05 00:37:37  solution cleared
+2026-12-05 00:38:17  volume mesh generated
+2026-12-05 00:38:17  initialized
+2026-12-05 00:38:17  run started
+2026-12-05 00:57:40  run finished: physical time 32.27868531500352 s, n/a steps, wall 0.3229 h, n/a s/step
+2026-12-05 00:57:40  exported to C:\PC Documents\empty_csv\lamL_1.50
+2026-12-05 00:57:40  saved C:\PC Documents\rao_empty_lamL1.50.sim
+2026-12-05 00:57:40  lambda/L = 1.50 total wall time 0.3342 h
+2026-12-05 00:57:40  ---- lambda/L = 1.75 ----
+2026-12-05 00:57:40  saved as C:\PC Documents\rao_empty_lamL1.75.sim
+2026-12-05 00:57:41  LambdaOverL = 1.75  (Lambda 8.435 m, Tw 2.324 s, dt 0.01162 s, t_stop 34.86 s)
+2026-12-05 00:57:41  solution cleared
+2026-12-05 00:58:00  volume mesh generated
+2026-12-05 00:58:00  initialized
+2026-12-05 00:58:00  run started
+2026-12-05 01:08:06  run finished: physical time 34.86496493534416 s, n/a steps, wall 0.1683 h, n/a s/step
+2026-12-05 01:08:06  exported to C:\PC Documents\empty_csv\lamL_1.75
+2026-12-05 01:08:06  saved C:\PC Documents\rao_empty_lamL1.75.sim
+2026-12-05 01:08:06  lambda/L = 1.75 total wall time 0.1739 h
+2026-12-05 01:08:06  ---- lambda/L = 2.25 ----
+2026-12-05 01:08:06  saved as C:\PC Documents\rao_empty_lamL2.25.sim
+2026-12-05 01:08:06  LambdaOverL = 2.25  (Lambda 10.85 m, Tw 2.636 s, dt 0.01318 s, t_stop 39.53 s)
+2026-12-05 01:08:07  solution cleared
+2026-12-05 01:08:19  volume mesh generated
+2026-12-05 01:08:19  initialized
+2026-12-05 01:08:19  run started
+2026-12-05 01:14:17  run finished: physical time 39.53315429481543 s, n/a steps, wall 0.09928 h, n/a s/step
+2026-12-05 01:14:17  exported to C:\PC Documents\empty_csv\lamL_2.25
+2026-12-05 01:14:17  saved C:\PC Documents\rao_empty_lamL2.25.sim
+2026-12-05 01:14:17  lambda/L = 2.25 total wall time 0.1030 h
+2026-12-05 01:14:17  ---- lambda/L = 2.50 ----
+2026-12-05 01:14:17  saved as C:\PC Documents\rao_empty_lamL2.50.sim
+2026-12-05 01:14:17  LambdaOverL = 2.50  (Lambda 12.05 m, Tw 2.778 s, dt 0.01389 s, t_stop 41.67 s)
+2026-12-05 01:14:17  solution cleared
+2026-12-05 01:14:30  volume mesh generated
+2026-12-05 01:14:30  initialized
+2026-12-05 01:14:30  run started
+2026-12-05 01:20:28  run finished: physical time 41.671603554163504 s, n/a steps, wall 0.09948 h, n/a s/step
+2026-12-05 01:20:28  exported to C:\PC Documents\empty_csv\lamL_2.50
+2026-12-05 01:20:28  saved C:\PC Documents\rao_empty_lamL2.50.sim
+2026-12-05 01:20:28  lambda/L = 2.50 total wall time 0.1031 h
+2026-12-05 01:20:28  ===== SweepEmptyTank finished =====
